@@ -1,0 +1,706 @@
+{
+  "version": 1,
+  "name": "バナナの株",
+  "grid": 1,
+  "texelsPerUnit": 1,
+  "palette": [
+    "#a6cc6e",
+    "#8fb85c",
+    "#58ad4a",
+    "#63b852",
+    "#4ea044"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "name": "主茎_根元",
+      "type": "cylinder",
+      "position": [
+        0,
+        15,
+        0
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 8,
+      "height": 30,
+      "segments": 10,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#8fb85c",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 7,
+      "radiusBottom": 8
+    },
+    {
+      "id": "p2",
+      "name": "主茎_上",
+      "type": "cylinder",
+      "position": [
+        0,
+        76,
+        0
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 7,
+      "height": 92,
+      "segments": 10,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#a6cc6e",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 6,
+      "radiusBottom": 7
+    },
+    {
+      "id": "p3",
+      "name": "子株1_根元",
+      "type": "cylinder",
+      "position": [
+        24,
+        7,
+        8
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 5,
+      "height": 15,
+      "segments": 8,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#8fb85c",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 4,
+      "radiusBottom": 5
+    },
+    {
+      "id": "p4",
+      "name": "子株1_上",
+      "type": "cylinder",
+      "position": [
+        24,
+        30,
+        8
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 4,
+      "height": 30,
+      "segments": 8,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#a6cc6e",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 3,
+      "radiusBottom": 4
+    },
+    {
+      "id": "p5",
+      "name": "子株1_葉1",
+      "type": "box",
+      "position": [
+        36,
+        57,
+        15
+      ],
+      "size": [
+        36,
+        1,
+        14
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        330,
+        40
+      ],
+      "color": "#4ea044",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p6",
+      "name": "子株1_葉2",
+      "type": "box",
+      "position": [
+        12,
+        57,
+        1
+      ],
+      "size": [
+        36,
+        1,
+        14
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        150,
+        40
+      ],
+      "color": "#4ea044",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p7",
+      "name": "子株2_根元",
+      "type": "cylinder",
+      "position": [
+        -14,
+        7,
+        -22
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 4,
+      "height": 15,
+      "segments": 8,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#8fb85c",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 3,
+      "radiusBottom": 4
+    },
+    {
+      "id": "p8",
+      "name": "子株2_上",
+      "type": "cylinder",
+      "position": [
+        -14,
+        25,
+        -22
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 3,
+      "height": 20,
+      "segments": 8,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#a6cc6e",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 2,
+      "radiusBottom": 3
+    },
+    {
+      "id": "p9",
+      "name": "子株2_葉1",
+      "type": "box",
+      "position": [
+        -21,
+        47,
+        -10
+      ],
+      "size": [
+        36,
+        1,
+        14
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        240,
+        40
+      ],
+      "color": "#4ea044",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p10",
+      "name": "子株2_葉2",
+      "type": "box",
+      "position": [
+        -7,
+        47,
+        -34
+      ],
+      "size": [
+        36,
+        1,
+        14
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        60,
+        40
+      ],
+      "color": "#4ea044",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p11",
+      "name": "葉1_立ち上がり",
+      "type": "box",
+      "position": [
+        19,
+        159,
+        3
+      ],
+      "size": [
+        80,
+        2,
+        34
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        350,
+        68
+      ],
+      "color": "#58ad4a",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p12",
+      "name": "葉1_垂れ",
+      "type": "box",
+      "position": [
+        70,
+        183,
+        12
+      ],
+      "size": [
+        78,
+        2,
+        30
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        350,
+        340
+      ],
+      "color": "#58ad4a",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p13",
+      "name": "葉2_立ち上がり",
+      "type": "box",
+      "position": [
+        23,
+        139,
+        33
+      ],
+      "size": [
+        80,
+        2,
+        38
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        305,
+        25
+      ],
+      "color": "#63b852",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p14",
+      "name": "葉2_垂れ",
+      "type": "box",
+      "position": [
+        66,
+        148,
+        94
+      ],
+      "size": [
+        78,
+        2,
+        34
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        305,
+        348
+      ],
+      "color": "#63b852",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p15",
+      "name": "葉3_立ち上がり",
+      "type": "box",
+      "position": [
+        -3,
+        159,
+        19
+      ],
+      "size": [
+        80,
+        2,
+        32
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        260,
+        68
+      ],
+      "color": "#4ea044",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p16",
+      "name": "葉3_垂れ",
+      "type": "box",
+      "position": [
+        -12,
+        183,
+        70
+      ],
+      "size": [
+        78,
+        2,
+        28
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        260,
+        340
+      ],
+      "color": "#4ea044",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p17",
+      "name": "葉4_立ち上がり",
+      "type": "box",
+      "position": [
+        -33,
+        139,
+        23
+      ],
+      "size": [
+        80,
+        2,
+        36
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        215,
+        25
+      ],
+      "color": "#58ad4a",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p18",
+      "name": "葉4_垂れ",
+      "type": "box",
+      "position": [
+        -94,
+        148,
+        66
+      ],
+      "size": [
+        78,
+        2,
+        32
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        215,
+        348
+      ],
+      "color": "#58ad4a",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p19",
+      "name": "葉5_立ち上がり",
+      "type": "box",
+      "position": [
+        -19,
+        159,
+        -3
+      ],
+      "size": [
+        80,
+        2,
+        34
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        170,
+        68
+      ],
+      "color": "#63b852",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p20",
+      "name": "葉5_垂れ",
+      "type": "box",
+      "position": [
+        -70,
+        183,
+        -12
+      ],
+      "size": [
+        78,
+        2,
+        30
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        170,
+        340
+      ],
+      "color": "#63b852",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p21",
+      "name": "葉6_立ち上がり",
+      "type": "box",
+      "position": [
+        -23,
+        139,
+        -33
+      ],
+      "size": [
+        80,
+        2,
+        38
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        125,
+        25
+      ],
+      "color": "#4ea044",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p22",
+      "name": "葉6_垂れ",
+      "type": "box",
+      "position": [
+        -66,
+        148,
+        -94
+      ],
+      "size": [
+        78,
+        2,
+        34
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        125,
+        348
+      ],
+      "color": "#4ea044",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p23",
+      "name": "葉7_立ち上がり",
+      "type": "box",
+      "position": [
+        3,
+        159,
+        -19
+      ],
+      "size": [
+        80,
+        2,
+        32
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        80,
+        68
+      ],
+      "color": "#58ad4a",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p24",
+      "name": "葉7_垂れ",
+      "type": "box",
+      "position": [
+        12,
+        183,
+        -70
+      ],
+      "size": [
+        78,
+        2,
+        28
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        80,
+        340
+      ],
+      "color": "#58ad4a",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p25",
+      "name": "葉8_立ち上がり",
+      "type": "box",
+      "position": [
+        33,
+        139,
+        -23
+      ],
+      "size": [
+        80,
+        2,
+        36
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        35,
+        25
+      ],
+      "color": "#63b852",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p26",
+      "name": "葉8_垂れ",
+      "type": "box",
+      "position": [
+        94,
+        148,
+        -66
+      ],
+      "size": [
+        78,
+        2,
+        32
+      ],
+      "radius": 2,
+      "height": 4,
+      "segments": 8,
+      "rotation": [
+        0,
+        35,
+        348
+      ],
+      "color": "#63b852",
+      "bone": null,
+      "colorMode": "solid"
+    }
+  ],
+  "bones": [],
+  "animations": [],
+  "unitCm": 1
+}

@@ -1,0 +1,534 @@
+{
+  "version": 1,
+  "name": "栗の大木",
+  "grid": 1,
+  "texelsPerUnit": 1,
+  "palette": [
+    "#6b4a30",
+    "#7a5638",
+    "#75523a",
+    "#3f8a3f",
+    "#4a9844",
+    "#53a24b",
+    "#3a7f3b"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "name": "根張り",
+      "type": "cylinder",
+      "position": [
+        0,
+        25,
+        0
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 56,
+      "height": 50,
+      "segments": 12,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#7a5638",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 32,
+      "radiusBottom": 56
+    },
+    {
+      "id": "p2",
+      "name": "幹",
+      "type": "cylinder",
+      "position": [
+        0,
+        185,
+        0
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 32,
+      "height": 290,
+      "segments": 12,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#6b4a30",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 25,
+      "radiusBottom": 32
+    },
+    {
+      "id": "p3",
+      "name": "根1",
+      "type": "cylinder",
+      "position": [
+        45,
+        32,
+        16
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 14,
+      "height": 50,
+      "segments": 8,
+      "rotation": [
+        14,
+        0,
+        322
+      ],
+      "color": "#7a5638",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 4,
+      "radiusBottom": 14
+    },
+    {
+      "id": "p4",
+      "name": "根2",
+      "type": "cylinder",
+      "position": [
+        -2,
+        32,
+        48
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 14,
+      "height": 50,
+      "segments": 8,
+      "rotation": [
+        40,
+        0,
+        1
+      ],
+      "color": "#7a5638",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 4,
+      "radiusBottom": 14
+    },
+    {
+      "id": "p5",
+      "name": "根3",
+      "type": "cylinder",
+      "position": [
+        -46,
+        32,
+        13
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 14,
+      "height": 50,
+      "segments": 8,
+      "rotation": [
+        11,
+        0,
+        38
+      ],
+      "color": "#7a5638",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 4,
+      "radiusBottom": 14
+    },
+    {
+      "id": "p6",
+      "name": "根4",
+      "type": "cylinder",
+      "position": [
+        -27,
+        32,
+        -40
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 14,
+      "height": 50,
+      "segments": 8,
+      "rotation": [
+        327,
+        0,
+        22
+      ],
+      "color": "#7a5638",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 4,
+      "radiusBottom": 14
+    },
+    {
+      "id": "p7",
+      "name": "根5",
+      "type": "cylinder",
+      "position": [
+        30,
+        32,
+        -38
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 14,
+      "height": 50,
+      "segments": 8,
+      "rotation": [
+        328,
+        0,
+        335
+      ],
+      "color": "#7a5638",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 4,
+      "radiusBottom": 14
+    },
+    {
+      "id": "p8",
+      "name": "枝(+x)",
+      "type": "cylinder",
+      "position": [
+        75,
+        440,
+        0
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 17,
+      "height": 300,
+      "segments": 8,
+      "rotation": [
+        0,
+        0,
+        330
+      ],
+      "color": "#75523a",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 11,
+      "radiusBottom": 17
+    },
+    {
+      "id": "p9",
+      "name": "枝(-x)",
+      "type": "cylinder",
+      "position": [
+        -75,
+        440,
+        0
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 17,
+      "height": 300,
+      "segments": 8,
+      "rotation": [
+        0,
+        0,
+        30
+      ],
+      "color": "#75523a",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 11,
+      "radiusBottom": 17
+    },
+    {
+      "id": "p10",
+      "name": "枝(+z)",
+      "type": "cylinder",
+      "position": [
+        0,
+        440,
+        75
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 17,
+      "height": 300,
+      "segments": 8,
+      "rotation": [
+        30,
+        0,
+        0
+      ],
+      "color": "#75523a",
+      "bone": null,
+      "colorMode": "solid",
+      "radiusTop": 11,
+      "radiusBottom": 17
+    },
+    {
+      "id": "p11",
+      "name": "樹冠1",
+      "type": "sphere",
+      "position": [
+        0,
+        640,
+        0
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 160,
+      "height": 4,
+      "segments": 12,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#3f8a3f",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p12",
+      "name": "樹冠2",
+      "type": "sphere",
+      "position": [
+        -240,
+        520,
+        20
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 150,
+      "height": 4,
+      "segments": 12,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#4a9844",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p13",
+      "name": "樹冠3",
+      "type": "sphere",
+      "position": [
+        250,
+        530,
+        -20
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 150,
+      "height": 4,
+      "segments": 12,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#53a24b",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p14",
+      "name": "樹冠4",
+      "type": "sphere",
+      "position": [
+        30,
+        460,
+        200
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 150,
+      "height": 4,
+      "segments": 12,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#3a7f3b",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p15",
+      "name": "樹冠5",
+      "type": "sphere",
+      "position": [
+        -30,
+        470,
+        -210
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 145,
+      "height": 4,
+      "segments": 12,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#4a9844",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p16",
+      "name": "樹冠6",
+      "type": "sphere",
+      "position": [
+        -130,
+        610,
+        130
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 120,
+      "height": 4,
+      "segments": 12,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#53a24b",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p17",
+      "name": "樹冠7",
+      "type": "sphere",
+      "position": [
+        140,
+        620,
+        -120
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 120,
+      "height": 4,
+      "segments": 12,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#3a7f3b",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p18",
+      "name": "樹冠8",
+      "type": "sphere",
+      "position": [
+        150,
+        420,
+        130
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 110,
+      "height": 4,
+      "segments": 12,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#3f8a3f",
+      "bone": null,
+      "colorMode": "solid"
+    },
+    {
+      "id": "p19",
+      "name": "樹冠9",
+      "type": "sphere",
+      "position": [
+        -150,
+        380,
+        -100
+      ],
+      "size": [
+        2,
+        4,
+        2
+      ],
+      "radius": 120,
+      "height": 4,
+      "segments": 12,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#53a24b",
+      "bone": null,
+      "colorMode": "solid"
+    }
+  ],
+  "bones": [],
+  "animations": [],
+  "unitCm": 1
+}
